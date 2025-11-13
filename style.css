@@ -1,0 +1,180 @@
+
+html, body {
+  width: 100%;
+  overflow-x: hidden !important;
+  margin: 0;
+  padding: 0;
+}
+
+.container-fluid,
+.row {
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden;
+}
+
+
+
+
+
+
+
+/* ==============================
+   FONTES PERSONALIZADAS
+================================= */
+@font-face {
+  font-family: 'Montserrat-Black';
+  src: url('FONTES/Montserrat-Black.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-ExtraBold';
+  src: url('FONTES/Montserrat-ExtraBold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Bold';
+  src: url('FONTES/Montserrat-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-SemiBold';
+  src: url('FONTES/Montserrat-SemiBold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Medium';
+  src: url('FONTES/Montserrat-Medium.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Light';
+  src: url('FONTES/Montserrat-Light.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ==============================
+   LAYOUT
+================================= */
+.coluna-direita-custom {
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: 0;
+}
+
+/* ==============================
+   TIPOGRAFIA
+================================= */
+.font-title {
+  font-family: 'Montserrat-ExtraBold', sans-serif !important;
+  color: #273473;
+  font-size: 42px;
+  line-height: 42px;
+  padding-top: 20px;
+  letter-spacing: -2px;
+}
+
+.font-title-mobile{
+  font-family: 'Montserrat-ExtraBold', sans-serif !important;
+  color: #273473;
+  font-size:24px;
+  line-height: 24px;
+  padding-top: 20px;
+  
+}
+
+.font-title-2 {
+  font-family: 'Montserrat-SemiBold', sans-serif;
+  color: #273473;
+  font-size: 20px;
+  letter-spacing: -1px;
+}
+
+.font-title-3 {
+  font-family: 'Montserrat-Light', sans-serif;
+  color: #273473;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.font-title-4,
+.font-title-6 {
+  font-family: 'Montserrat-Black', sans-serif;
+  color: #273473;
+  font-size: 29px;
+  line-height: 20px;
+}
+
+.font-title-6-mobile{
+    
+  font-family: 'Montserrat-Black', sans-serif;
+  color: #273473;
+  font-size: 24px;
+  line-height: 20px;
+
+}
+
+
+.font-title-4-mobile{font-family: 'Montserrat-Black', sans-serif;
+  color: #273473;
+  font-size: 24px;
+  line-height: 20px;}
+
+.font-title-5 {
+  font-family: 'Montserrat-Black', sans-serif;
+  color: #9ac31d;
+  font-size: 64px;
+  line-height: 20px;
+}
+
+.font-title-7 {
+  font-family: 'Montserrat-Bold', sans-serif;
+  color: #273473;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.font-title-8 {
+  font-family: 'Montserrat-Medium', sans-serif;
+  color: #273473;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+
+/* ==============================
+   OUTROS ESTILOS
+================================= */
+.linha-data {
+  color: #273473;
+}
+
+.btn-dr {
+  background-color:#86c400;
+  border: none;
+  padding: 12px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 767.98px) {
+  .coluna-direita-custom-mobile {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: -10px;
+}
+
+}
+

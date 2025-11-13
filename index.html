@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máxima de Portas Abertas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="android-chrome-192x192-1-150x150.png">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            min-height: 100vh;
+            position: relative;
+            color: #fff;
+        }
+
+        .hero img.bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .btn-custom {
+            background-color: #ffc107;
+            border: none;
+            color: #000;
+            font-weight: 600;
+        }
+
+        .btn-custom:hover {
+            background-color: #e0a800;
+            color: #fff;
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <section class="hero d-flex align-items-center">
+        <img src="bg.webp" alt="Criança da Escola Máxima" class="bg d-none d-md-block">
+        <img src="bg-mobile.webp" alt="Criança da Escola Máxima" class="bg d-md-none w-100" style="height: auto;">
+
+        <div class="container-fluid">
+            <div class="row align-items-center">
+
+                <!-- COLUNA ESQUERDA -->
+                <div class="col-lg-6 col-md-12 mb-3 mb-lg-0 ps-lg-5 ps-0">
+                    <img src="logo-maximo.webp" alt="" class="img-fluid d-none d-md-block" style="width:40%;">
+                    <!--   <h1 class="fw-bold mb-3">Máxima de <span>Portas</span> <span>Abertas</span></h1> -->
+                    <p class="lead mb-4 font-title d-none d-md-block ">Conheça o ensino de<br> qualidade máxima.</p>
+                    <p class="lead mb-4 font-title-mobile d-block d-md-none text-center">Conheça o ensino de<br>
+                        qualidade máxima.</p>
+
+                    <!-- Mobile -->
+                    <div class="d-flex flex-column align-items-center flex-row d-md-none text-center gap-5">
+                        <div class="d-flex align-items-center justify-content-center w-100 mb-2 ps-3">
+                            <img src="logo-maximo.webp" alt="" class="img-fluid" style="width:35%; margin-right:30px;">
+                            <div>
+                                <p class="mb-3 font-title-3">Próximo evento:</p>
+                                <h1 class="fw-bolder display-5 pt-2 pb-2 font-title-5 m-0">29/11</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Finaliza Mobile -->
+
+
+                    <ul class="list-unstyled d-none d-md-block">
+                        <li class="font-title-2 mb-2"><img src="icon-list.png" style="padding-right: 5px;"> Visita
+                            guiada no colégio;</li>
+                        <li class="font-title-2 mb-2"><img src="icon-list.png" style="padding-right: 5px;"> Palestra
+                            sobre nossa proposta pedagógica;</li>
+                        <li class="font-title-2 mb-2"><img src="icon-list.png" style="padding-right: 5px;"> Vivência de
+                            projetos pedagógicos;</li>
+                        <li class="font-title-2 mb-2 d-flex align-items-start">
+                            <img src="icon-list.png" alt="ícone" class="me-2 mt-1" style=" height:auto;">
+                            <span>Realização da matrícula com <br> condição especial.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- COLUNA DIREITA -->
+                <div
+                    class="col-lg-5 offset-lg-1 col-md-12 text-center pe-5 coluna-direita-custom coluna-direita-custom-mobile ">
+                    <p class="mb-1 font-title-3 d-none d-md-block">Próximo evento:</p>
+                    <h2 class="fw-bold font-title-4 d-none d-md-block ">Vagas Limitadas</h2>
+                    <h2 class="fw-bold font-title-4-mobile d-block d-md-none pt-4 ">Vagas Limitadas</h2>
+                    <h1 class="fw-bolder display-5 pt-5 pb-2 font-title-5 d-none d-md-block">29/11</h1>
+                    <hr class="linha-data  d-none d-md-block">
+
+                    <h3 class="fw-bold mb-3 font-title-6 d-none d-md-block ">Inscreva-se:</h3>
+                    <h3 class="fw-bold mb-3 font-title-6-mobile d-block d-md-none ">Inscreva-se:</h3>
+                    <div class="d-grid gap-3 mb-4 ">
+                        <a href="https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdKSmpGdEdIdG1CQzZsMUU4WjhQM3R4bXFw/register?internalAccess=true&_gl=1*19obrrs*_ga*MTE3MDk0NjExNS4xNzYyMzc4NDE0*_ga_2RQHC3TJ81*czE3NjI5Njc1ODQkbzIkZzAkdDE3NjI5Njc1ODQkajYwJGwwJGgw"
+                            class="btn-dr font-title-7 shadow rounded text-decoration-none" id="btn-iniciar-form-1"
+                            target="_blank">Educação Infantil</a>
+                        <a href="https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdKSmpDc3N3TGtFSlVEeDJ3TCtoOUJOOVNL/register?internalAccess=true&_gl=1*19obrrs*_ga*MTE3MDk0NjExNS4xNzYyMzc4NDE0*_ga_2RQHC3TJ81*czE3NjI5Njc1ODQkbzIkZzAkdDE3NjI5Njc1ODQkajYwJGwwJGgw"
+                            class="btn-dr font-title-7 shadow rounded text-decoration-none" id="btn-iniciar-form-2"
+                            target="_blank">Ensino Fundamental I <span class="font-title-8 text-decoration-none"><br>(1º
+                                ao 5º
+                                ano)</span></a>
+                        <a href="https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdKSmpNc1RvaGlMVm5wOGdrOTVUaTBKUmJ1/register?internalAccess=true&_gl=1*58t3cp*_ga*MTE3MDk0NjExNS4xNzYyMzc4NDE0*_ga_2RQHC3TJ81*czE3NjI5Njc1ODQkbzIkZzAkdDE3NjI5Njc1ODQkajYwJGwwJGgw"
+                            class="btn-dr font-title-7 shadow rounded text-decoration-none" id="btn-iniciar-form-3"
+                            target="_blank">Ensino Fundamental II <span
+                                class="font-title-8 text-decoration-none"><br>(6º ao 9º
+                                ano)</span></a>
+                    </div>
+
+                    <div class="d-flex justify-content-lg-center justify-content-center gap-4 mb-4">
+                        <a href="https://escolamaxima.com.br" id="btn-site" class="font-title-8">Ir para o site</a>
+                        <a href="https://escolamaxima.com.br/matriculas2026/assets/pdfs/maxima-edital-2026.pdf"
+                            id="btn-edital" class="font-title-8" target="_blank">Ver edital</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function () {
+            // Captura os parâmetros da URL atual
+            var urlParams = new URLSearchParams(window.location.search);
+
+            // Se houver parâmetros, adiciona a todos os links <a>
+            if (urlParams.toString()) {
+                document.querySelectorAll('a').forEach(anchor => {
+                    try {
+                        let url = new URL(anchor.href);
+                        urlParams.forEach((value, key) => {
+                            url.searchParams.set(key, value);
+                        });
+                        anchor.href = url.toString();
+                    } catch (e) {
+                        // Evita erros caso o href não seja uma URL válida
+                        console.warn("URL inválida ignorada:", anchor.href);
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
